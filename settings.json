@@ -5,8 +5,8 @@
   "price_min": {},
   "price_max": {},
   "discord_hook_url": "",
-  "telegram_token": "9036057889:AAH7Xv6811WbNheR25P-0GVhmz_rxADmYMk",
-  "telegram_chat_id": "6572122627",
+  "telegram_token": "",
+  "telegram_chat_id": "",
   "proxies": {},
   "exclude": [
     "セット",
