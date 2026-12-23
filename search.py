@@ -172,6 +172,7 @@ def search(keyword, args, sites=None, maximum_page=2) -> list[Item]:
                 time.sleep(2)
 
             for r in responses:
+                logging.info(f"{site} p={page} '{keyword}': HTTP {r.status_code}, {len(r.content)} bytes, parsed before: {len(results)}")
                 if r.status_code != 200:
                     continue
                 soup = BeautifulSoup(r.content, "html.parser")
