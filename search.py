@@ -176,6 +176,7 @@ def search(keyword, args, sites=None, maximum_page=2) -> list[Item]:
                 if r.status_code != 200:
                     continue
                 soup = BeautifulSoup(r.content, "html.parser")
+                logging.info(f"DEBUG {site}: title={soup.title.get_text(strip=True) if soup.title else None!r}, itemCode={r.text.count('itemCode=')}, product={len(soup.find_all('div', class_='product'))}, yahoo={len(soup.find_all('div', class_='yahoo-search-result'))}")
                 if site == "yahoo":
                     elements = soup.find_all("div", class_="yahoo-search-result")
                 elif site in ("mercari", "rakuma"):
