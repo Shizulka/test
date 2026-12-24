@@ -990,5 +990,13 @@
     "productURL": "https://jp.mercari.com/item/m59874866826",
     "imageURL": null,
     "price": "680"
+  },
+  "[mercari]m84217955084": {
+    "site": "mercari",
+    "productID": "m84217955084",
+    "productName": "ナンバカ ロック 丸井コラボ缶バッジ",
+    "productURL": "https://jp.mercari.com/item/m84217955084",
+    "imageURL": null,
+    "price": "380"
   }
 }
