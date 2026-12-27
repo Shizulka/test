@@ -1702,5 +1702,13 @@
     "productURL": "https://jp.mercari.com/item/2JH6mEprpEhpZonV638wSc",
     "imageURL": null,
     "price": "9350"
+  },
+  "[mercari]2JGE2y8ndicoCo3iNTaSTS": {
+    "site": "mercari",
+    "productID": "2JGE2y8ndicoCo3iNTaSTS",
+    "productName": "ナンバカ 3／双又翔",
+    "productURL": "https://jp.mercari.com/item/2JGE2y8ndicoCo3iNTaSTS",
+    "imageURL": null,
+    "price": "300"
   }
 }
