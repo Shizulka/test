@@ -8,7 +8,7 @@ from pathlib import Path
 
 import requests
 
-from search import Item, mercari_details, search
+from search import Item, is_available, mercari_details, search
 
 SITE_NAME = {
     "mercari": "メルカリ",
@@ -211,6 +211,9 @@ def run() -> None:
         return
 
     for item_id, item in new_items.items():
+        if not is_available(item):
+            logging.info(f"Skipped unavailable item: {item.productURL}")
+            continue
         logging.info(f"Found new item: {item.productURL}")
         if args["discord_hook_url"]:
             notify("discord", item, args, discord_hook_url=args["discord_hook_url"])
