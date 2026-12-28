@@ -27,6 +27,27 @@ class Item:
         self.created = None
 
 
+def _is_regular(pid: str) -> bool:
+    # звичайні лоти мають ID виду m123..., решта - Mercari Shops
+    return pid.startswith("m") and pid[1:].isdigit()
+
+
+def is_available(item: Item) -> bool:
+    # для Mercari Shops цей запит, імовірно, не підходить, тому їх не перевіряємо
+    if not _is_regular(item.productID):
+        return True
+
+    async def check():
+        found = await Mercapi().item(item.productID)
+        return found is not None and found.status == "on_sale"
+
+    try:
+        return asyncio.run(check())
+    except Exception as e:
+        logging.warning(f"Availability check failed for {item.productID}: {e}")
+        return True  # краще зайве повідомлення, ніж пропущений лот
+
+
 async def _fetch_mercari_async(keyword: str, maximum_page: int = 1) -> list[Item]:
     client = Mercapi()
     items: list[Item] = []
@@ -55,7 +76,8 @@ async def _fetch_mercari_async(keyword: str, maximum_page: int = 1) -> list[Item
 
                     photos = getattr(raw, "thumbnails", None) or []
                     item.imageURL = photos[0] if photos else None
-                    item.productURL = f"https://jp.mercari.com/item/{pid}"
+                    path = "item" if _is_regular(pid) else "shops/product"
+                    item.productURL = f"https://jp.mercari.com/{path}/{pid}"
                     item.created = getattr(raw, "created", None)
                     items.append(item)
                 break
