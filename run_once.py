@@ -2,6 +2,7 @@ import json
 import logging
 import os
 import time
+from datetime import datetime, timedelta
 from io import BytesIO
 from pathlib import Path
 
@@ -18,6 +19,7 @@ SITE_NAME = {
 
 STATE_FILE = Path("state.json")
 SETTINGS_FILE = Path("settings.json")
+MAX_AGE = timedelta(hours=48)
 
 
 def load_json() -> dict:
@@ -187,7 +189,9 @@ def run() -> None:
                 continue
 
             if item.id not in state:
-                if not is_first_run:
+                # старі лоти, що вперше потрапили у видачу, лише запам'ятовуємо
+                is_old = item.created is not None and datetime.now(item.created.tzinfo) - item.created > MAX_AGE
+                if not is_first_run and not is_old:
                     new_items[item.id] = item
                 state[item.id] = item_to_dict(item)
             else:

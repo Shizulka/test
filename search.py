@@ -3,6 +3,7 @@ import logging
 import time
 
 from mercapi import Mercapi
+from mercapi.requests import SearchRequestData
 
 MERCARI_CONDITIONS = {
     "新品、未使用": "0",
@@ -23,6 +24,7 @@ class Item:
         self.productURL = None
         self.imageURL = None
         self.price = None
+        self.created = None
 
 
 async def _fetch_mercari_async(keyword: str, maximum_page: int = 1) -> list[Item]:
@@ -33,7 +35,12 @@ async def _fetch_mercari_async(keyword: str, maximum_page: int = 1) -> list[Item
     for page in range(1, maximum_page + 1):
         for attempt in range(3):
             try:
-                res = await client.search(keyword)
+                res = await client.search(
+                    keyword,
+                    sort_by=SearchRequestData.SortBy.SORT_CREATED_TIME,
+                    sort_order=SearchRequestData.SortOrder.ORDER_DESC,
+                    status=[SearchRequestData.Status.STATUS_ON_SALE],
+                )
                 raw_items = getattr(res, "items", None) or []
                 for raw in raw_items:
                     pid = str(getattr(raw, "id_", None) or getattr(raw, "id", "") or "").strip()
@@ -46,9 +53,10 @@ async def _fetch_mercari_async(keyword: str, maximum_page: int = 1) -> list[Item
                     price = getattr(raw, "price", None)
                     item.price = str(price) if price is not None else None
 
-                    photos = getattr(raw, "photos", None) or []
+                    photos = getattr(raw, "thumbnails", None) or []
                     item.imageURL = photos[0] if photos else None
                     item.productURL = f"https://jp.mercari.com/item/{pid}"
+                    item.created = getattr(raw, "created", None)
                     items.append(item)
                 break
             except Exception as e:
