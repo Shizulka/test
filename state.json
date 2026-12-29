@@ -747,9 +747,9 @@
     "site": "mercari",
     "productID": "2JNYZrFZyWR9Bmb3QNuZFc",
     "productName": "DVD / TVアニメ / ナンバカ 05",
-    "productURL": "https://jp.mercari.com/item/2JNYZrFZyWR9Bmb3QNuZFc",
-    "imageURL": null,
-    "price": "5720"
+    "productURL": "https://jp.mercari.com/shops/product/2JNYZrFZyWR9Bmb3QNuZFc",
+    "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2JNYZrErBtYTB5iqVQNBmh.jpg@webp",
+    "price": "5148"
   },
   "[mercari]m48288977380": {
     "site": "mercari",
@@ -1123,9 +1123,9 @@
     "site": "mercari",
     "productID": "2JNYZraA629Q6fWo9kg765",
     "productName": "BD / TVアニメ / ナンバカ 08(Blu-ray)",
-    "productURL": "https://jp.mercari.com/item/2JNYZraA629Q6fWo9kg765",
-    "imageURL": null,
-    "price": "9350"
+    "productURL": "https://jp.mercari.com/shops/product/2JNYZraA629Q6fWo9kg765",
+    "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2JNYZrZNAbamhQws9QXa9Z.jpg@webp",
+    "price": "8415"
   },
   "[mercari]m87297406407": {
     "site": "mercari",
@@ -1821,7 +1821,7 @@
     "productName": "DVD / TVアニメ / ナンバカ 01",
     "productURL": "https://jp.mercari.com/shops/product/2JNYZrCnVibfkrzMiC5qmi",
     "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2JNYZrC2qvxga42QcmPNoP.jpg@webp",
-    "price": "6380"
+    "price": "5742"
   },
   "[mercari]m34979230310": {
     "site": "mercari",
@@ -2069,7 +2069,7 @@
     "productName": "BD / TVアニメ / ナンバカ 06(Blu-ray)",
     "productURL": "https://jp.mercari.com/shops/product/2JH6mEomVZgN69yAxE72jd",
     "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2JH6mEnJybjAnTGQ8RBqx2.jpg@webp",
-    "price": "9350"
+    "price": "8415"
   },
   "[mercari]2JNYZrXiDbe3kh74ipwWMa": {
     "site": "mercari",
@@ -2286,5 +2286,13 @@
     "productURL": "https://jp.mercari.com/item/m72982602216",
     "imageURL": "https://static.mercdn.net/thumb/item/webp/m72982602216_1.jpg?1787998094",
     "price": "480"
+  },
+  "[mercari]2JH6mEobgqtARe5nKZsERS": {
+    "site": "mercari",
+    "productID": "2JH6mEobgqtARe5nKZsERS",
+    "productName": "BD / TVアニメ / ナンバカ 03(Blu-ray)",
+    "productURL": "https://jp.mercari.com/shops/product/2JH6mEobgqtARe5nKZsERS",
+    "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2JH6mEnEZALURZQSy3H8Vu.jpg@webp",
+    "price": "6732"
   }
 }
