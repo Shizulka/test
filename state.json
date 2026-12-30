@@ -2310,5 +2310,37 @@
     "productURL": "https://jp.mercari.com/item/m22615057311",
     "imageURL": "https://static.mercdn.net/thumb/item/webp/m22615057311_1.jpg?1798627411",
     "price": "2500"
+  },
+  "[mercari]2Jbe765HgDxzCWANG8nR5S": {
+    "site": "mercari",
+    "productID": "2Jbe765HgDxzCWANG8nR5S",
+    "productName": "【中古】TVアニメ「ナンバカ」2巻 [DVD]",
+    "productURL": "https://jp.mercari.com/shops/product/2Jbe765HgDxzCWANG8nR5S",
+    "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2Jbe764JNRZ4Gm23FMsSrr.jpg@webp",
+    "price": "10115"
+  },
+  "[mercari]2Jbe763AWnRWcKzDXenp8t": {
+    "site": "mercari",
+    "productID": "2Jbe763AWnRWcKzDXenp8t",
+    "productName": "【中古】TVアニメ「ナンバカ」4巻 [DVD]",
+    "productURL": "https://jp.mercari.com/shops/product/2Jbe763AWnRWcKzDXenp8t",
+    "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2Jbe762CUkoxkhUixc44un.jpg@webp",
+    "price": "7769"
+  },
+  "[mercari]2Jbe75ymV3VfwZC5pKqu9Z": {
+    "site": "mercari",
+    "productID": "2Jbe75ymV3VfwZC5pKqu9Z",
+    "productName": "【中古】TVアニメ「ナンバカ」5巻 [Blu-ray]",
+    "productURL": "https://jp.mercari.com/shops/product/2Jbe75ymV3VfwZC5pKqu9Z",
+    "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2Jbe75xomKkvY9RULJusQY.jpg@webp",
+    "price": "6426"
+  },
+  "[mercari]2Jbe75yDXpnMS6tAJvzisX": {
+    "site": "mercari",
+    "productID": "2Jbe75yDXpnMS6tAJvzisX",
+    "productName": "【中古】TVアニメ「ナンバカ」1巻 [DVD]",
+    "productURL": "https://jp.mercari.com/shops/product/2Jbe75yDXpnMS6tAJvzisX",
+    "imageURL": "https://assets.mercari-shops-static.com/-/small/plain/2Jbe75xFpFUVgsWFpgPcqK.jpg@webp",
+    "price": "10115"
   }
 }
